@@ -3,7 +3,7 @@
 # Usage : python3 scripts/packs/cejm.py
 import json, os
 
-TITLE = "CEJM — BTS SIO"
+TITLE = "CEJM — Méthode et révision express"
 SUBJECT = "CEJM"
 
 COURSE = r"""

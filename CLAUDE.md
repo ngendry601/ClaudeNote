@@ -88,7 +88,10 @@ Case 3 | Case 4
 
 | id | Source | Contenu |
 |---|---|---|
-| `cejm` (v4) | `scripts/packs/cejm.py` | CEJM complet, 22 flashcards, 40 questions |
+| `cejm-droit` (v1) | `scripts/packs/cejm_droit.py` | CEJM Droit complet (méthode du cas pratique, sources, juridictions, preuve, contrat, responsabilité, structures, numérique/PI/RGPD, travail, concurrence) + **section « questions types et réponses modèles »**, 21 flashcards, 41 questions |
+| `cejm-eco` (v1) | `scripts/packs/cejm_eco.py` | CEJM Économie (agents, VA/PIB, financement, marché, défaillances, État/politiques, croissance, numérique, travail, mondialisation, auteurs), 13 flashcards, 26 questions |
+| `cejm-management` (v1) | `scripts/packs/cejm_management.py` | CEJM Management (organisations, parties prenantes/RSE, décision, PESTEL/Porter/SWOT, stratégies, structures, GRH, calculs, auteurs), 13 flashcards, 24 questions |
+| `cejm` (v5) | `scripts/packs/cejm.py` | « CEJM — Méthode et révision express » : méthode de l'épreuve + mots clés des 3 matières, 22 flashcards, 40 questions (l'ancien cours CEJM unique, gardé pour ne pas perdre la progression) |
 | `cyber-slam` (v2) | `scripts/packs/cyber_slam.py` | Cybersécurité SLAM (OWASP Top 10 **2025** + correspondance 2021, failles dans le code, auth, SSO, crypto, RGPD), 19 flashcards, 38 questions |
 | `anglais-sio` (v2) | `scripts/packs/anglais_sio.py` | Anglais : connecteurs logiques + vocabulaire informatique (cyber, IA, dev, réseaux, données/entreprise), faux amis, phrases utiles, 17 flashcards, 35 questions |
 | `cge-vrai-faux` (v1) | `scripts/packs/cge_vrai_faux.py` | CGE « Le vrai du faux », ~20 références, 22 flashcards, 21 questions |
