@@ -245,7 +245,7 @@ Fait générateur -> Lien de causalité -> Dommage
 
 | Clause | Conditions de validité |
 |---|---|
-| **Non-concurrence** | **4 conditions cumulatives** : protéger les **intérêts légitimes** de l'entreprise, **limitée dans le temps et l'espace**, tenir compte des **spécificités de l'emploi**, **contrepartie financière** (Cass. soc., 10 juill. 2002) |
+| **Non-concurrence** | **5 conditions cumulatives** : protéger les **intérêts légitimes** de l'entreprise, **limitée dans le temps**, **limitée dans l'espace**, tenir compte de l'**emploi** du salarié, **contrepartie financière** (Cass. soc., 10 juill. 2002). Moyen mnémotechnique : *Intérêts, Temps, Espace, Emploi, Argent* |
 | **Mobilité** | **zone géographique précisément définie**, mise en œuvre de bonne foi |
 | **Confidentialité** | ne pas divulguer les informations de l'entreprise (même après le contrat) |
 | **Exclusivité** | justifiée et proportionnée ; pas pour un temps partiel |
@@ -331,7 +331,7 @@ Fondée sur la **responsabilité civile** (art. 1240) : il faut une faute, un do
 
 ### Travail
 - **Quels sont les éléments du contrat de travail ?** Prestation de travail, rémunération, **lien de subordination**.
-- **Une clause de non-concurrence sans contrepartie financière est-elle valable ?** **Non** : les 4 conditions sont cumulatives.
+- **Une clause de non-concurrence sans contrepartie financière est-elle valable ?** **Non** : les 5 conditions sont cumulatives.
 - **L'employeur peut-il lire les courriels d'un salarié ?** Oui pour les courriels **professionnels** (présumés tels), **pas** ceux identifiés « **personnel** », et seulement avec un dispositif **déclaré, proportionné**, après information des salariés et du CSE.
 - **L'employeur peut-il imposer un nouveau lieu de travail ?** Oui s'il s'agit du **même secteur géographique** ou d'une **clause de mobilité** valable ; sinon c'est une **modification du contrat** qui exige l'accord du salarié.
 - **Un CDD a été conclu sans écrit. Conséquence ?** Il est **requalifié en CDI**.
@@ -563,12 +563,9 @@ card("Contrat de travail : éléments et types", r"""
 """)
 
 card("Quelles clauses dans un contrat de travail ?", r"""
-**Non-concurrence : 4 conditions cumulatives**
+**Non-concurrence : 5 conditions cumulatives**
 
-- intérêt légitime de l'entreprise
-- limitée dans le ==temps et l'espace==
-- adaptée à l'emploi
-- ==contrepartie financière==
+==Intérêts, Temps, Espace, Emploi, Argent==
 
 | Autres clauses | Condition |
 |---|---|
@@ -719,8 +716,8 @@ add(type="qcm", q="Quel élément distingue le contrat de travail d'un contrat d
 add(type="qcm", context="Un développeur est embauché en CDD pendant 3 ans pour assurer la maintenance permanente du logiciel de gestion de l'entreprise.",
     q="Que risque l'employeur ?", choices=["Rien", "La requalification du CDD en CDI", "Une simple amende", "La nullité du contrat sans conséquence"], answer=1,
     explain="Un CDD ne peut pas pourvoir durablement un emploi lié à l'activité normale de l'entreprise : il est requalifié en CDI.")
-add(type="multi", q="Quelles conditions doit remplir une clause de non-concurrence ?", choices=["Protéger les intérêts légitimes de l'entreprise", "Être limitée dans le temps et l'espace", "Prévoir une contrepartie financière", "Être signée devant notaire", "Tenir compte des spécificités de l'emploi"], answers=[0, 1, 2, 4],
-    explain="4 conditions cumulatives (Cass. soc., 10 juillet 2002). Il n'y a aucune exigence de notaire.")
+add(type="multi", q="Quelles conditions doit remplir une clause de non-concurrence ?", choices=["Protéger les intérêts légitimes de l'entreprise", "Être limitée dans le temps et l'espace", "Prévoir une contrepartie financière", "Être signée devant notaire", "Tenir compte de l'emploi du salarié"], answers=[0, 1, 2, 4],
+    explain="5 conditions cumulatives (Cass. soc., 10 juillet 2002) : Intérêts, Temps, Espace, Emploi, Argent. Il n'y a aucune exigence de notaire.")
 add(type="qcm", context="L'employeur installe un logiciel qui enregistre la navigation web de tous les salariés, sans les en informer.",
     q="Ce dispositif est-il licite ?", choices=["Oui, l'ordinateur appartient à l'employeur", "Non : information préalable des salariés, consultation du CSE et proportionnalité sont obligatoires", "Oui, si le salarié a fait une faute", "Oui, sur les heures de travail"], answer=1,
     explain="Art. L1222-4 (information préalable), consultation du CSE et art. L1121-1 (proportionnalité). Un dispositif caché rend en principe la preuve contestable.")

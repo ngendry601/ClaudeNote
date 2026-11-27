@@ -88,7 +88,8 @@ Case 3 | Case 4
 
 | id | Source | Contenu |
 |---|---|---|
-| `cejm-droit` (v1) | `scripts/packs/cejm_droit.py` | CEJM Droit complet (méthode du cas pratique, sources, juridictions, preuve, contrat, responsabilité, structures, numérique/PI/RGPD, travail, concurrence) + **section « questions types et réponses modèles »**, 21 flashcards, 41 questions |
+| `cejm-eval-droit` (v1) | `scripts/packs/cejm_eval_droit.py` | « CEJM — Éval de droit » : **fiche du prof de l'utilisateur** (contrat de travail, clause de non-concurrence en **5 conditions** — Intérêts, Temps, Espace, Emploi, Argent —, démission, logiciel du salarié, fidélisation, méthode en 5 étapes), 15 flashcards, 29 questions |
+| `cejm-droit` (v2) | `scripts/packs/cejm_droit.py` | CEJM Droit complet (méthode du cas pratique, sources, juridictions, preuve, contrat, responsabilité, structures, numérique/PI/RGPD, travail, concurrence) + **section « questions types et réponses modèles »**, 21 flashcards, 41 questions |
 | `cejm-eco` (v1) | `scripts/packs/cejm_eco.py` | CEJM Économie (agents, VA/PIB, financement, marché, défaillances, État/politiques, croissance, numérique, travail, mondialisation, auteurs), 13 flashcards, 26 questions |
 | `cejm-management` (v1) | `scripts/packs/cejm_management.py` | CEJM Management (organisations, parties prenantes/RSE, décision, PESTEL/Porter/SWOT, stratégies, structures, GRH, calculs, auteurs), 13 flashcards, 24 questions |
 | `cejm` (v5) | `scripts/packs/cejm.py` | « CEJM — Méthode et révision express » : méthode de l'épreuve + mots clés des 3 matières, 22 flashcards, 40 questions (l'ancien cours CEJM unique, gardé pour ne pas perdre la progression) |

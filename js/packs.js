@@ -3,7 +3,8 @@ import { state, save, createCourse, setCourseStudy, getFolder } from './store.js
 import { normalizeStudy } from './ai.js';
 
 export const PACKS = [
-  { id: 'cejm-droit', version: 1, url: 'data/cejm-droit.json', title: 'CEJM — Droit', desc: 'Tout le programme de droit + questions types et réponses modèles' },
+  { id: 'cejm-eval-droit', version: 1, url: 'data/cejm-eval-droit.json', title: 'CEJM — Éval de droit', desc: 'Contrat de travail, clause de non-concurrence, démission, logiciel du salarié' },
+  { id: 'cejm-droit', version: 2, url: 'data/cejm-droit.json', title: 'CEJM — Droit', desc: 'Tout le programme de droit + questions types et réponses modèles' },
   { id: 'cejm-eco', version: 1, url: 'data/cejm-eco.json', title: 'CEJM — Économie', desc: 'Agents, marché, État, croissance, numérique, travail, mondialisation' },
   { id: 'cejm-management', version: 1, url: 'data/cejm-management.json', title: 'CEJM — Management', desc: 'Organisations, décision, diagnostic, stratégies, structures, GRH' },
   { id: 'cejm', version: 5, url: 'data/cejm.json', title: 'CEJM — Méthode et révision express', desc: "Méthode de l'épreuve, mots clés et auteurs" },
